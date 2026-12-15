@@ -106,6 +106,13 @@ cloudflare-add-list-to-rule/
 ├── .env.example               # Modelo de configuração
 ├── .gitignore                 # Regras de exclusão do Git
 ├── aplicar_bloqueio_waf.py    # Script principal
+├── LICENSE                    # Licença MIT
 ├── README.md                  # Documentação do projeto
 └── requirements.txt           # Dependências Python
 ```
+
+---
+
+## Licença
+
+Este projeto está licenciado sob a **Licença MIT** — consulte o arquivo [LICENSE](LICENSE) para mais detalhes. Você pode usar, copiar, modificar e distribuir o código livremente, desde que mantenha os avisos de direitos autorais originais.

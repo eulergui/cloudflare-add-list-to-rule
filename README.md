@@ -113,6 +113,12 @@ cloudflare-add-list-to-rule/
 
 ---
 
+## Transparência
+
+Este projeto foi desenvolvido com o auxílio de Inteligência Artificial, tendo seu código revisado, testado e validado em ambiente de produção.
+
+---
+
 ## Licença
 
 Este projeto está licenciado sob a **Licença MIT** — consulte o arquivo [LICENSE](LICENSE) para mais detalhes. Você pode usar, copiar, modificar e distribuir o código livremente, desde que mantenha os avisos de direitos autorais originais.

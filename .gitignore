@@ -1,0 +1,18 @@
+# Ambiente virtual Python
+venv/
+.venv/
+env/
+
+# Configurações do VS Code
+.vscode/
+
+# Variáveis de ambiente com credenciais
+.env
+
+# Pasta de logs gerados pelas execuções
+logs/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class

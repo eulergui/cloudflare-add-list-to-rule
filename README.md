@@ -30,9 +30,10 @@ Script em Python para aplicar e padronizar automaticamente uma regra de firewall
 
 ## Instalação e Configuração (com `venv`)
 
-1. **Clone o repositório ou acesse a pasta do projeto:**
+1. **Clone o repositório e acesse a pasta do projeto:**
    ```bash
-   cd seu-repositorio
+   git clone https://github.com/eulergui/cloudflare-add-list-to-rule.git
+   cd cloudflare-add-list-to-rule
    ```
 
 2. **Crie o ambiente virtual Python:**
@@ -92,3 +93,19 @@ Script em Python para aplicar e padronizar automaticamente uma regra de firewall
    ```bash
    deactivate
    ```
+
+---
+
+## Estrutura do Projeto
+
+```text
+cloudflare-add-list-to-rule/
+├── logs/                      # Logs das execuções (ignorado pelo Git)
+├── venv/                      # Ambiente virtual isolado (ignorado pelo Git)
+├── .env                       # Credenciais e configurações reais (ignorado pelo Git)
+├── .env.example               # Modelo de configuração
+├── .gitignore                 # Regras de exclusão do Git
+├── aplicar_bloqueio_waf.py    # Script principal
+├── README.md                  # Documentação do projeto
+└── requirements.txt           # Dependências Python
+```
